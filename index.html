@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+	<title>Kim Sample Portfolio</title>
+	<meta name="description" content="A sleek, glassmorphic, futuristic portfolio with dark mode, parallax scrolling, and interactive 3D projects.">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header class="navbar" data-reveal="fade-in">
+		<div class="container nav-inner">
+			<div class="brand"><span class="brand-badge"></span> Kim — Sample Portfolio</div>
+			<button id="navToggle" class="burger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primaryNav">
+				<span class="burger-bar" aria-hidden="true"></span>
+				<span class="burger-bar" aria-hidden="true"></span>
+				<span class="burger-bar" aria-hidden="true"></span>
+			</button>
+			<nav id="primaryNav" class="nav-links" role="navigation">
+				<a href="#work">Work</a>
+				<a href="#profile">Profile</a>
+				<a href="#about">About</a>
+				<a href="#contact">Contact</a>
+			</nav>
+			<div class="toggle" title="Toggle theme">
+				<label class="switch">
+					<input id="themeToggle" type="checkbox" aria-label="Toggle dark mode">
+					<span class="knob"></span>
+				</label>
+			</div>
+		</div>
+	</header>
+
+	<section class="hero">
+		<div class="parallax-layer" data-speed="0.25"></div>
+		<div class="grid-veil" aria-hidden="true"></div>
+		<div class="container">
+			<h1 data-reveal="fade-up">Hi, I’m Kim — I craft fast, modern web experiences</h1>
+			<p data-reveal="fade-up" style="--reveal-delay: 80ms;">Lorem ipsum dolor sit amet consectetur adipiscing elit. Dolor sit amet consectetur adipiscing elit quisque faucibus.</p>
+			<div class="cta-row" data-reveal="fade-up" style="--reveal-delay: 160ms;">
+				<a class="button primary" href="#work">
+					<span>View Projects</span>
+					<span class="shine"></span>
+				</a>
+				<a class="button" href="#contact">
+					<span>Get in Touch</span>
+					<span class="shine"></span>
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<section id="profile" class="section">
+		<div class="container">
+			<div class="title" data-reveal="fade-up">
+				<span class="badge">Profile</span>
+				<h2>Meet Kim Mondido</h2>
+			</div>
+			<div class="profile-grid">
+				<div class="profile-photo" data-reveal="fade-up">
+					<img src="profile.jpg" alt="Photo of Kim" width="520" height="520" loading="lazy">
+				</div>
+				<div class="profile-content" data-reveal="fade-up" style="--reveal-delay: 120ms;">
+					<h3>Hello!</h3>
+					<p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Amet consectetur adipiscing elit quisque faucibus ex sapien. Quisque faucibus ex sapien vitae pellentesque sem placerat. Vitae pellentesque sem placerat in id cursus mi.</p>
+					<div class="cta-row" style="margin-top:12px;">
+						<a class="button" href="#contact"><span>Work with me</span><span class="shine"></span></a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section id="work" class="section">
+		<div class="container">
+			<div class="title" data-reveal="fade-up">
+				<span class="badge">Projects</span>
+				<h2>Featured Work</h2>
+			</div>
+			<div class="projects">
+				<article class="card tilt" data-reveal="scale-in" style="--reveal-delay: 0ms;">
+					<div class="meta">
+						<div class="tags">
+							<span>Mobile App</span>
+							<span>React</span>
+							<span>JavaScript</span>
+							<span>Laravel</span>
+							<span>Tailwind CSS</span>
+							<span>MySQL</span>
+						</div>
+						<span class="badge">2025</span>
+					</div>
+					<div class="preview-3d has-image">
+						<img class="project-image" src="Login.jpg" alt="City High Mobile App" loading="lazy">
+						<div class="cube">
+							<div class="face front">UI</div>
+							<div class="face back">UX</div>
+							<div class="face right">3D</div>
+							<div class="face left">Glow</div>
+							<div class="face top">Glass</div>
+							<div class="face bottom">Speed</div>
+						</div>
+					</div>
+					<h3>City High</h3>
+					<p>A Lorem ipsum dolor sit amet consectetur adipiscing elit. Amet consectetur adipiscing elit quisque faucibus ex sapien. Quisque faucibus ex sapien vitae pellentesque sem placerat. Vitae pellentesque sem placerat in id cursus mi.</p>
+					<div class="cta-row" style="margin-top:12px;">
+						<a class="button" href="#" aria-label="View demo of Portfolio Website"><span>View Demo</span><span class="shine"></span></a>
+						<a class="button" href="#" aria-label="View details of Portfolio Website"><span>Details</span><span class="shine"></span></a>
+					</div>
+				</article>
+
+				<article class="card tilt" data-reveal="scale-in" style="--reveal-delay: 100ms;">
+					<div class="meta">
+						<div class="tags">
+							<span>Mobile App</span>
+							<span>React</span>
+							<span>JavaScript</span>
+							<span>Tailwind CSS</span>
+							<span>Async Storage</span>
+						</div>
+						<span class="badge">2024</span>
+					</div>
+					<div class="preview-3d">
+						<div class="cube" style="animation-duration: 10.5s;">
+							<div class="face front">Data</div>
+							<div class="face back">Live</div>
+							<div class="face right">Dash</div>
+							<div class="face left">Sync</div>
+							<div class="face top">UI</div>
+							<div class="face bottom">Ops</div>
+						</div>
+					</div>
+					<h3>Habit Tracker App</h3>
+					<p>A single‑page analytics site with real‑time API data, animated charts, and clean navigation.</p>
+					<div class="cta-row" style="margin-top:12px;">
+						<a class="button" href="#" aria-label="View demo of Business Dashboard Website"><span>View Demo</span><span class="shine"></span></a>
+						<a class="button" href="#" aria-label="View details of Business Dashboard Website"><span>Details</span><span class="shine"></span></a>
+					</div>
+				</article>
+
+				<article class="card tilt" data-reveal="scale-in" style="--reveal-delay: 200ms;">
+					<div class="meta">
+						<div class="tags">
+							<span>Website</span>
+							<span>3D CSS</span>
+							<span>Animation</span>
+							<span>Accessibility</span>
+						</div>
+						<span class="badge">2024</span>
+					</div>
+					<div class="preview-3d">
+						<div class="cube" style="animation-duration: 7.5s;">
+							<div class="face front">Case</div>
+							<div class="face back">Study</div>
+							<div class="face right">Perf</div>
+							<div class="face left">Clean</div>
+							<div class="face top">Fast</div>
+							<div class="face bottom">UI</div>
+						</div>
+					</div>
+					<h3>JeBe Hardware Inventory</h3>
+					<p>A high‑contrast marketing page focused on speed, clarity, and engaging micro‑interactions.</p>
+					<div class="cta-row" style="margin-top:12px;">
+						<a class="button" href="#" aria-label="View demo of Landing Page Website"><span>View Demo</span><span class="shine"></span></a>
+						<a class="button" href="#" aria-label="View details of Landing Page Website"><span>Details</span><span class="shine"></span></a>
+					</div>
+				</article>
+			</div>
+		</div>
+	</section>
+
+	<section id="about" class="section">
+		<div class="container">
+			<div class="title" data-reveal="fade-up">
+				<span class="badge">About</span>
+				<h2>Introduction & Skills</h2>
+			</div>
+			<div class="about-grid">
+				<div class="about-card" data-reveal="fade-up">
+					<h3>Introduction</h3>
+					<p>I'm Kim, a front‑end developer focused on crafting elegant interfaces with purposeful motion. I enjoy designing systems that are accessible, performant, and delightful to use.</p>
+				</div>
+				<div class="about-card" data-reveal="fade-up" style="--reveal-delay: 120ms;">
+					<h3>Skills</h3>
+					<ul class="list">
+						<li>Core: HTML,CSS, JavaScript, React, Laravel, MySQL, PHP</li>
+						<li>UI/UX: Figma, Framer</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section id="contact" class="section">
+		<div class="container">
+			<div class="title" data-reveal="fade-up">
+				<span class="badge">Contact</span>
+				<h2>Let’s make something beautiful</h2>
+			</div>
+				<div class="contact" data-reveal="fade-up" style="--reveal-delay: 80ms;">
+				<form class="contact-card" onsubmit="event.preventDefault(); alert('Thanks! I\'ll be in touch.');">
+					<div style="display:grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom:12px;">
+						<input class="input" type="text" placeholder="Your name" required>
+						<input class="input" type="email" placeholder="Email" required>
+					</div>
+					<textarea class="input" placeholder="Tell me about your project" required></textarea>
+					<div style="display:flex; justify-content: flex-end; gap: 10px; margin-top:12px;">
+						<button class="button" type="reset"><span>Reset</span><span class="shine"></span></button>
+						<button class="button primary" type="submit"><span>Send</span><span class="shine"></span></button>
+					</div>
+				</form>
+				<div class="contact-card">
+					<h3>Elsewhere</h3>
+					<p class="" style="color:var(--muted);">Find me on the platforms below or email me directly.</p>
+					<div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:10px;">
+						<a class="button" href="/cdn-cgi/l/email-protection#167e737a7a7956736e777b667a733875797b">Email</a>
+						<a class="button" href="#">LinkedIn</a>
+						<a class="button" href="#">GitHub</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<footer class="footer" data-reveal="fade-in">
+		<div class="container">© <span id="year"></span> Kim. Lorem ipsum dolor sit amet consectetur, adipisicing elit.</div>
+	</footer>
+
+	<script src="app.js" defer></script></body>
+</html> 	
